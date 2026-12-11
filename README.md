@@ -5,6 +5,13 @@ Industrial Robot Predictive Maintenance using Data Analytics, Power BI and Rando
 ## Project Overview
 This project analyses industrial machine operating data to identify patterns associated with machine failures.
 
+## Team Members
+* **Lavenia E Kakde** – `23ETRE409009`
+* **M. V Jishnu** – `23ETRE409011`
+* **Divya Dharshini N V** – `23ETRE409014`
+* **Shakthi Keshavaa K** – `23ETRE409019`
+* **Sagar Katwe** – `23ETRE409302`
+
 ## Dataset
 - Dataset: AI4I 2020 Predictive Maintenance Dataset
 - Total records: 10,000
@@ -27,6 +34,11 @@ This project analyses industrial machine operating data to identify patterns ass
 5. Model evaluation
 6. Dashboard visualization
 
+## Repository Structure
+* `data/` – Contains the `ai4i2020.csv` dataset.
+* `notebooks/` – Jupyter Notebook containing IQR outlier screening, descriptive analysis, 5-fold cross-validation, threshold sensitivity analysis, and Random Forest modeling (`200` trees, `80:20` train-test split).
+* `dashboard/` – Power BI (`.pbix`) file and visual exports of the Industrial Machine Predictive Maintenance Dashboard.
+* `docs/` – Assignment report, presentation slides, and academic book chapter draft.
 ## Model Results
 - Accuracy: 98.35%
 - Precision: 83.02%
